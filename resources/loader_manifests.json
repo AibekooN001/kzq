@@ -1,0 +1,20 @@
+{
+  "fabric": {
+    "0.15.1": {
+      "installer_url": "local://loader_placeholders/fabric/fabric-installer-placeholder.jar",
+      "installer_filename": "fabric-installer-0.15.1.jar"
+    }
+  },
+  "forge": {
+    "47.1.0": {
+      "installer_url": "local://loader_placeholders/forge/forge-installer-placeholder.jar",
+      "installer_filename": "forge-installer-47.1.0.jar"
+    }
+  },
+  "quilt": {
+    "0.21.2": {
+      "installer_url": "local://loader_placeholders/quilt/quilt-installer-placeholder.jar",
+      "installer_filename": "quilt-installer-0.21.2.jar"
+    }
+  }
+}

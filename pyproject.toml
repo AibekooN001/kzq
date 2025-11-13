@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=67"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orda-launcher"
+version = "0.1.0"
+description = "ORDA launcher mod support foundation"
+readme = "README.md"
+authors = [{ name = "ORDA Team" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+orda = "orda.cli:main"
