@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+build/
+coverage/
+.DS_Store
+*.log
+*.sqlite
+.tmp/
+tmp/
+.vscode/
