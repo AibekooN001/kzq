@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "app"
+  },
+  "include": ["app/main/**/*", "app/shared/**/*", "app/preload/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
